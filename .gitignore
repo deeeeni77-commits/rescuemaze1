@@ -1,0 +1,24 @@
+# بیلد و خروجی
+build/
+out/
+bin/
+*.bin
+*.hex
+*.elf
+*.o
+*.obj
+*.map
+
+# فایل‌های سیستمی و IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.user
+*.workspace
+
+# فایل‌های موقت
+*.tmp
+*.log
+__pycache__/
+*.pyc
