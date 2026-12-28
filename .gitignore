@@ -1,3 +1,6 @@
+# PlatformIO
+.pio/
+
 # بیلد و خروجی
 build/
 out/
